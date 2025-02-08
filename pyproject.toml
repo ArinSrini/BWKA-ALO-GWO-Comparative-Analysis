@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bwka-comparative-analysis"
+version = "1.0.0"
+description = "Black-winged Kite Algorithm vs Ant Lion Optimizer vs Grey Wolf Optimizer on F1-F12, with a BWKA-PSO hybrid and a centre-bias study"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Arindham Srinivasan" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "matplotlib>=3.7"]
+keywords = ["metaheuristics", "optimization", "black-winged kite algorithm", "grey wolf optimizer", "ant lion optimizer", "benchmark functions"]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["metaheuristics"]
