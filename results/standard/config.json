@@ -1,0 +1,33 @@
+{
+  "suite": "standard",
+  "algorithms": [
+    "BWKA",
+    "GWO",
+    "ALO",
+    "PSO",
+    "BWKA-PSO",
+    "BWKA-vector"
+  ],
+  "functions": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12"
+  ],
+  "runs": 30,
+  "iters": 500,
+  "pop": 30,
+  "dim": 30,
+  "workers": 2,
+  "out": "results/standard",
+  "seeds": "100000*suite_id + 1000*function_index + run (shared across algorithms)",
+  "numpy": "2.5.3"
+}
