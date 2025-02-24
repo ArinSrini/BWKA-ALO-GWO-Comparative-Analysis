@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or the results, please cite the paper below."
+title: "BWKA vs ALO vs GWO: comparative analysis on benchmark functions"
+type: software
+authors:
+  - family-names: Srinivasan
+    given-names: Arindham
+repository-code: "https://github.com/ArinSrini/BWKA-ALO-GWO-Comparative-Analysis"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Comparative Analysis of the Black-winged Kite Algorithm (BWKA) with Ant Lion Optimizer and Grey Wolf Optimizer using Benchmark Functions for Global Optimization"
+  authors:
+    - family-names: Ganesh
+      given-names: Narayanan
+    - family-names: R
+      given-names: Aravind Shankar
+    - family-names: Arindham
+      given-names: Srinivasan
+    - family-names: Ramanan
+      given-names: Arvind Venkat
+  collection-title: "2025 AI-Driven Smart Healthcare for Society 5.0"
+  conference:
+    name: "2025 AI-Driven Smart Healthcare for Society 5.0"
+    city: Kolkata
+    country: IN
+    date-start: 2025-02-14
+    date-end: 2025-02-15
+  publisher:
+    name: IEEE
+  year: 2025
+  start: 131
+  end: 136
+  doi: "10.1109/IEEECONF64992.2025.10962946"
+  url: "https://ieeexplore.ieee.org/document/10962946"
