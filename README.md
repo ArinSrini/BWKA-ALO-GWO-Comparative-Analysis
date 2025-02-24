@@ -5,7 +5,7 @@
 **Code, data and extended experiments for our IEEE paper on nature-inspired global optimization**
 
 [![Paper](https://img.shields.io/badge/IEEE-10.1109%2FIEEECONF64992.2025.10962946-00629B?logo=ieee&logoColor=white)](https://doi.org/10.1109/IEEECONF64992.2025.10962946)
-[![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)](#reproduce-everything)
+[![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](#reproduce-everything)
 [![tests](https://github.com/ArinSrini/BWKA-ALO-GWO-Comparative-Analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/ArinSrini/BWKA-ALO-GWO-Comparative-Analysis/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 

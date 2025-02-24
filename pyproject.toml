@@ -9,7 +9,7 @@ description = "Black-winged Kite Algorithm vs Ant Lion Optimizer vs Grey Wolf Op
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Arindham Srinivasan" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "matplotlib>=3.7"]
 keywords = ["metaheuristics", "optimization", "black-winged kite algorithm", "grey wolf optimizer", "ant lion optimizer", "benchmark functions"]
 
